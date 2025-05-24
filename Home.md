@@ -1,4 +1,4 @@
-[Welcome to the jsme-editor.github.io wiki!
+[Welcome to the jsme-editor wiki!
 ](https://github.com/aibolem/jsme-editor/wiki/Home)
 
 https://aibolem.github.io/jsme-editor/dist/JSME_test.html
