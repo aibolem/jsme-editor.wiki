@@ -27,5 +27,6 @@ https://ibanknatoprad.github.io/jsme-editor/jsme-hall-of-fame.html
 <img width="939" height="442" alt="image" src="https://github.com/user-attachments/assets/ea22e1c3-74fe-4a01-ad3f-e3da65a087c2" />
 
 
+https://peter-ertl.com/molecular/substituents/sigmas.html
 
-
+<img width="507" height="385" alt="image" src="https://github.com/user-attachments/assets/78beee56-37fc-408a-a6bc-05e787917abe" />
